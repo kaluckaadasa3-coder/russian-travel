@@ -1,0 +1,4 @@
+.place{display:grid;grid-template-columns:460fr 484fr;grid-template-areas:"title meta" "image text";column-gap:40px;row-gap:46px;align-items:start;margin-top:80px}
+.place:first-child{margin-top:0}
+@media (max-width:1023px){.place{column-gap:20px;row-gap:28px;margin-top:56px}}
+@media (max-width:767px){.place{grid-template-columns:100%;grid-template-areas:"title" "meta" "image" "text";row-gap:22px;margin-top:40px}}

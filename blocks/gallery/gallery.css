@@ -1,0 +1,5 @@
+.gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin:66px 0 0;padding:0 48px;list-style:none}
+@media (max-width:1279px){.gallery{grid-template-columns:repeat(3,1fr);gap:10px}}
+@media (max-width:1023px){.gallery{grid-template-columns:repeat(2,1fr);padding:0 28px}}
+@media (max-width:767px){.gallery{margin-top:40px;padding:0 10px}}
+@media (max-width:424px){.gallery{grid-template-columns:1fr;gap:8px}}

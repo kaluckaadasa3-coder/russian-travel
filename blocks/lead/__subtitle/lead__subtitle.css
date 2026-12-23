@@ -1,0 +1,2 @@
+.lead__subtitle{max-width:500px;margin:30px auto 0;padding:0 10px;font-size:clamp(16px,2.6vw,30px);line-height:1.2;text-wrap:balance}
+@media (max-width:767px){.lead__subtitle{margin-top:16px}}

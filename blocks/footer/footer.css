@@ -1,0 +1,3 @@
+.footer{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:66px 48px 20px}
+@media (max-width:1023px){.footer{padding:40px 28px 20px;flex-wrap:wrap}}
+@media (max-width:767px){.footer{flex-direction:column;align-items:flex-start;padding:34px 10px 16px}}

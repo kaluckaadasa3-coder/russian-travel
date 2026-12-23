@@ -1,0 +1,2 @@
+.place__meta{grid-area:meta;align-self:end}
+@media (max-width:767px){.place__meta{padding:0 10px}}

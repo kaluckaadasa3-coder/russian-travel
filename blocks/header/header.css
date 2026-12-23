@@ -1,0 +1,2 @@
+.header{display:flex;justify-content:space-between;align-items:center;padding:28px 48px 0}
+@media (max-width:767px){.header{padding:10px 10px 0}}

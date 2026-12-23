@@ -1,0 +1,3 @@
+.place__link{color:#fff;font-size:18px;text-underline-offset:4px;overflow-wrap:anywhere;transition:opacity .3s}
+.place__link:hover{opacity:.7}
+@media (max-width:1023px){.place__link{font-size:14px}}
